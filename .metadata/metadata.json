@@ -1,0 +1,12 @@
+{
+  "name" : "Better Suez Canal Border",
+  "id" : "",
+  "version" : "z.250713.1",
+  "supported_game_version" : "",
+  "short_description" : "",
+  "tags" : [],
+  "relationships" : [],
+  "game_custom_data" : {
+    "multiplayer_synchronized" : true
+  }
+}
